@@ -9,11 +9,14 @@ The altimeter looks like this
 You will need to download the Arduino ide from the [Arduino web site](https://www.arduino.cc/). 
 Make sure that you install ESP32 support
 The project depend on the following libraries
-  - TFT
-  - Adafruit ADXL345
-  - Adafruit unified
+  - TFT_eSPI
   - Button2
-  - uiwidgets
+  - TFT_eWidget
+  - Pangodream_18650_CL (battery level)
+  - ESP32Tone
+  - BMP280, only if you use that sensor (see the config.h file). It is in my [support libraries](https://github.com/bdureau/AltimetersLibs)
+
+The library for the BMP085/BMP180 pressure sensor is included with the code
   
 Compile with the following options:
 
